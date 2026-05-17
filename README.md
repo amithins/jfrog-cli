@@ -202,3 +202,4 @@ community. Read more about this in the [JFrog CLI Plugin Developer Guide](https:
 # Release Notes
 
 The release notes are available [here](https://github.com/jfrog/jfrog-cli/releases).
+
